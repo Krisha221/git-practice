@@ -1,1 +1,3 @@
 this is version 1 for practicing and learning git
+
+ok! now I have done a second commit, and most probably this line would be third commit
